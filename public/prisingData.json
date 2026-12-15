@@ -1,0 +1,50 @@
+[
+  {
+    "id": "card-1",
+    "name": "WordPress.com Personal",
+    "price": "$4/mo ",
+    "description": "A low-cost plan for blogs and simple personal sites.",
+    "features": [
+      "Custom domain included",
+      "Block-based editor",
+      "Ad-free site",
+      "Themes and plugins available on higher plans"
+    ]
+  },
+  {
+    "id": "card-2",
+    "name": "Framer Basic",
+    "price": "$5/mo",
+    "description": "A design-focused builder for portfolios and creative work.",
+    "features": [
+      "Real-time design collaboration",
+      "AI website generator",
+      "CMS and SEO tools",
+      "Custom code support"
+    ]
+  },
+  {
+    "id": "card-3",
+    "name": "Wix Light",
+    "price": "$17/mo",
+    "description": "A beginner-friendly builder with templates and room to grow into selling.",
+    "features": [
+      "Drag-and-drop editor",
+      "AI website builder",
+      "Free web hosting",
+      "App market for added features"
+    ]
+  },
+  {
+    "id": "card-4",
+    "name": "Squarespace Basic",
+    "price": "$19/mo",
+    "description": "A polished, template-based option for portfolios and personal sites.",
+    "features": [
+      "Curated template library",
+      "Drag-and-drop editor",
+      "Built-in SEO tools",
+      "Built-in email marketing tools"
+    ]
+  }
+]
