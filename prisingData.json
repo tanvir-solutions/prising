@@ -15,6 +15,7 @@
     "id": "card-2",
     "name": "Framer Basic",
     "price": "$5/mo",
+    "popular": true,
     "description": "A design-focused builder for portfolios and creative work.",
     "features": [
       "Real-time design collaboration",
